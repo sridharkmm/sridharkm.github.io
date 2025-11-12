@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SRIDHAR KM — Professional Portfolio</title>
+  <meta name="description" content="Portfolio — SRIDHAR KM | Frontend & Networking" />
+  <style>
+    :root{--bg:#0b1220;--card:#0f1724;--muted:#94a3b8;--accent:#7c3aed;--accent2:#06b6d4;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:#e6eef8;background:linear-gradient(180deg,#051023 0%,var(--bg) 100%);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+
+    .wrap{max-width:1100px;margin:28px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(6,11,20,0.6);border:2px solid rgba(255,255,255,0.1)}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .hero{flex:1}
+    h1{font-size:28px;margin-bottom:6px}
+    .sub{color:var(--muted);margin-bottom:10px}
+
+    .btn{display:inline-flex;gap:8px;align-items:center;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#9f7aea);color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;backdrop-filter: blur(6px);box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .skill{width:120px;height:120px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;transition:transform .28s ease, box-shadow .28s ease}
+    .skill:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(7,12,30,0.6)}
+    .skill svg{width:36px;height:36px;margin-bottom:8px}
+    .skill strong{font-size:14px}
+    .skill p{color:var(--muted);font-size:13px;margin-top:6px}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .project{border-radius:12px;padding:12px;background:linear-gradient(90deg, rgba(255,255,255,0.012), rgba(255,255,255,0.006));transition:transform .25s ease}
+    .project:hover{transform:translateY(-6px)}
+    .project img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    .meta{color:var(--muted);font-size:13px;margin-top:8px}
+
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-item{display:flex;align-items:center;gap:10px}
+    .contact-item svg{width:18px;height:18px}
+
+    .topology{width:100%;height:200px;border-radius:10px;padding:12px;background:linear-gradient(180deg, rgba(124,58,237,0.06), rgba(6,182,212,0.02));display:flex;align-items:center;justify-content:center}
+    .code{background:#071026;padding:12px;border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#9be7ff;overflow:auto}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    @media (max-width:980px){.grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.avatar{width:96px;height:96px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">
+        <img src="sridhar.jpg" alt="Sridhar KM Profile Photo">
+      </div>
+      <div class="hero">
+        <h1>SRIDHAR KM</h1>
+        <div class="sub">Frontend Developer • Networking Enthusiast • Building clean UIs & reliable networks</div>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <a class="btn btn-primary" href="mailto:tasridhar9384478008@gmail.com">Email · tasridhar9384478008@gmail.com</a>
+          <a class="btn btn-ghost" href="tel:+919384478008">Call · +91 9384478008</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/sridhar-km-8b90a0292" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h3>Professional Summary</h3>
+          <p style="margin-top:8px;color:var(--muted)">I’m a frontend developer with hands-on networking knowledge (subnets, VLANs, routing). I make responsive, accessible interfaces using HTML, CSS and JavaScript, and I also configure and troubleshoot LAN/WAN environments. I’m open to frontend roles, internships and freelance work.</p>
+
+          <h3 style="margin-top:16px">Skills</h3>
+          <div class="skills">
+            <div class="skill" title="HTML"><strong>HTML</strong><p>Semantic markup</p></div>
+            <div class="skill" title="CSS"><strong>CSS</strong><p>Responsive layouts</p></div>
+            <div class="skill" title="JavaScript"><strong>JavaScript</strong><p>ES6+, DOM</p></div>
+            <div class="skill" title="Networking"><strong>Networking</strong><p>Subnetting, VLANs</p></div>
+            <div class="skill" title="GitHub"><strong>GitHub</strong><p>Version control</p></div>
+            <div class="skill" title="Canva"><strong>Canva</strong><p>Design assets</p></div>
+          </div>
+
+          <h3 style="margin-top:16px">Selected Projects</h3>
+          <div class="projects" style="margin-top:8px">
+            <div class="project">
+              <img src="https://via.placeholder.com/400x200/071b2a/fff?text=Portfolio+Landing" alt="Portfolio">
+              <h4 style="margin-top:8px">Portfolio Landing</h4>
+              <div class="meta">Responsive single-page site built with HTML/CSS/JS.</div>
+            </div>
+            <div class="project">
+              <img src="https://via.placeholder.com/400x200/071b2a/fff?text=Home+Lab" alt="Home Lab">
+              <h4 style="margin-top:8px">Home Lab Automation</h4>
+              <div class="meta">Raspberry Pi + Ansible setup for network services.</div>
+            </div>
+          </div>
+
+          <h3 style="margin-top:16px">Networking — quick demo</h3>
+          <div class="topology">
+            <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg">
+              <g id="r1" transform="translate(280,40)">
+                <rect x="-50" y="-22" width="100" height="44" rx="8" fill="white" fill-opacity="0.06"/>
+                <text x="0" y="6" text-anchor="middle" font-size="12" fill="#e6eef8">Core Router</text>
+              </g>
+              <g id="s1" transform="translate(120,140)"><rect x="-48" y="-18" width="96" height="36" rx="8" fill="white" fill-opacity="0.04"/><text x="0" y="6" text-anchor="middle" font-size="12" fill="#e6eef8">Switch A (VLAN10)</text></g>
+              <g id="s2" transform="translate(440,140)"><rect x="-48" y="-18" width="96" height="36" rx="8" fill="white" fill-opacity="0.04"/><text x="0" y="6" text-anchor="middle" font-size="12" fill="#e6eef8">Switch B (VLAN20)</text></g>
+              <line x1="280" y1="40" x2="120" y2="140" stroke="rgba(255,255,255,0.04)" stroke-width="2"/>
+              <line x1="280" y1="40" x2="440" y2="140" stroke="rgba(255,255,255,0.04)" stroke-width="2"/>
+            </svg>
+          </div>
+
+          <div style="margin-top:10px" class="code">
+<pre># Example: basic OSPF config
+router ospf 1
+ network 192.168.10.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.255 area 0
+!
+# VLAN configuration
+interface Vlan10
+ ip address 192.168.10.1 255.255.255.0
+interface Vlan20
+ ip address 192.168.20.1 255.255.255.0</pre>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Contact</h3>
+          <div class="contact-list" style="margin-top:8px">
+            <div class="contact-item"><strong>Phone:</strong><div class="muted">+91 9384478008</div></div>
+            <div class="contact-item"><strong>Email:</strong><div class="muted">tasridhar9384478008@gmail.com</div></div>
+            <div class="contact-item"><strong>LinkedIn:</strong><a href="https://www.linkedin.com/in/sridhar-km-8b90a0292" target="_blank">View Profile</a></div>
+            <div class="contact-item">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="20" height="20" style="border-radius:4px">
+              <a href="https://www.instagram.com/itz_sridhar__/" target="_blank">@itz_sridhar__</a>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <a class="btn btn-primary" href="#" id="githubBtn">View GitHub</a>
+            <a class="btn btn-ghost" href="#" id="canvaBtn">Open Canva Designs</a>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">
+            Education: Kongu Arts and Science College (Autonomous)<br/>
+            School: Bharath Matric Hr Sec School
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>Made with ❤️ • SRIDHAR KM — Frontend & Networking · Email: tasridhar9384478008@gmail.com</footer>
+  </div>
+
+  <script>
+    document.getElementById('githubBtn').addEventListener('click', ()=>{
+      const url = prompt('Enter your GitHub URL', 'https://github.com/');
+      if(url) window.open(url, '_blank');
+    });
+    document.getElementById('canvaBtn').addEventListener('click', ()=>{
+      const url = prompt('Enter your Canva link', 'https://www.canva.com/');
+      if(url) window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
